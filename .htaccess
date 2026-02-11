@@ -1,0 +1,23 @@
+#<IfModule mod_rewrite.c>
+#    RewriteEngine On
+#    RewriteBase /
+#    RewriteCond %{REQUEST_FILENAME} !-f
+#    RewriteCond %{REQUEST_FILENAME} !-d
+#    RewriteRule ^(.*)$ index.php/$1 [L,QSA]
+#</IfModule>
+
+#AddType application/x-httpd-php .php
+#DirectoryIndex index.php
+
+#ErrorDocument 400 https://vmhost.cc/z-40x.html
+#ErrorDocument 401 https://vmhost.cc/z-40x.html
+#ErrorDocument 403 https://vmhost.cc/z-40x.html
+#ErrorDocument 404 http://vip88.ccccocccc.cc/admin
+#ErrorDocument 503 https://vmhost.cc/z-50x.html
+
+
+RewriteEngine On
+RewriteBase /
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L,QSA] # 转发到根目录index.php

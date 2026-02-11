@@ -1,0 +1,56 @@
+.control-panel {
+      display: grid;
+      grid-template-columns: 1fr minmax(160px, auto) minmax(220px, auto);
+      gap: 0.75rem;
+      align-items: center;
+      margin: 2rem 0;
+      padding: 1rem;
+      background: #f8f9fa;
+      border-radius: 8px;
+    }
+
+    .parser-select {
+      min-width: 130px;
+      width: 100%;
+    }
+
+    .url-input {
+      width: 100%;
+    }
+
+    .control-buttons {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    .control-button {
+      flex: 1;
+      min-width: 80px;
+    }
+
+    @media (max-width: 768px) {
+      .control-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .control-buttons {
+        justify-content: center;
+      }
+
+      .control-button {
+        flex: 1 1 auto;
+        min-width: 120px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .control-panel {
+        padding: 0.5rem;
+      }
+
+      .control-button {
+        min-width: 100%;
+      }
+    }
